@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+/* ============================================================
+   Ruffini — brand theme
+   Colors sampled from the brand artwork (warm, vintage bakery).
+   ============================================================ */
+@theme {
+  /* Parchment / cream tones */
+  --color-cream-50: #faf6ec;
+  --color-cream-100: #f4ecda;
+  --color-cream-200: #ecdfc4;
+  --color-cream-300: #e8d8b8;
+
+  /* Warm wood / crust browns */
+  --color-crust-400: #b98a5e;
+  --color-crust-500: #8a5a3c;
+  --color-crust-600: #785838;
+  --color-crust-700: #5f4127;
+
+  /* Caramel accent */
+  --color-caramel-400: #d8a878;
+
+  /* Ink — the wordmark slate */
+  --color-ink-700: #45474c;
+  --color-ink-800: #3a3c40;
+  --color-ink-900: #2c2e31;
+
+  --font-sans: var(--font-nunito), ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --background: #faf6ec;
+  --foreground: #3a3c40;
+}
+
+body {
+  background:
+    radial-gradient(120% 80% at 50% -10%, #fdfaf2 0%, #f6efe0 45%, #f0e6d2 100%)
+      fixed;
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
