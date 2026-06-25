@@ -91,9 +91,8 @@ export const site = {
 
   /** Opening hours, used by the menu page / future "open now" badge. */
   hours: [
-    { days: "Lun – Jue", time: "19:00 – 23:30" },
-    { days: "Vie – Sáb", time: "19:00 – 00:30" },
-    { days: "Domingo", time: "19:00 – 23:30" },
+    { days: "Lunes – Viernes", time: "09:00 – 17:00" },
+    { days: "Sábado y Domingo", time: "Cerrado" },
   ],
 } as const;
 

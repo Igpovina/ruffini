@@ -6,12 +6,12 @@ export function Hero() {
   return (
     <header className="flex flex-col items-center text-center">
       <Image
-        src="/brand/ruffini-casa.png"
+        src="/brand/ruffini-badge.png"
         alt={`${site.name} — logo`}
-        width={260}
-        height={224}
+        width={280}
+        height={204}
         priority
-        className="h-auto w-48 drop-shadow-sm sm:w-56"
+        className="h-auto w-56 drop-shadow-sm sm:w-64"
       />
 
       <p className="mt-4 max-w-xs text-balance text-base font-medium text-ink-800">
